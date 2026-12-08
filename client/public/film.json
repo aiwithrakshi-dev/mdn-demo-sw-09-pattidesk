@@ -1,0 +1,71 @@
+{
+  "draft": true,
+  "syncPassed": false,
+  "status": "Demo draft; full production sync and feature acceptance remain blocked",
+  "durationSeconds": 125.52,
+  "durationLabel": "2:06",
+  "mp4": "/manus-storage/public/patti-product-film-1080p_15850c27.mp4",
+  "mp4_720": "/manus-storage/public/patti-product-film-720p_c0b0952b.mp4",
+  "webm": "/manus-storage/public/patti-product-film-1080p_0b68f551.webm",
+  "poster": "/manus-storage/public/poster_aecf70f4.webp",
+  "captions": "/manus-storage/public/captions.en_2c568702.vtt",
+  "chapterTrack": "/manus-storage/public/chapters_bb3ade78.vtt",
+  "transcriptUrl": "/manus-storage/public/transcript_11bd21de.md",
+  "transcript": "Welcome to Patti. Your shops just speak their order, and it lands in your system, priced and confirmed. This demo shows a generated fixture transcript becoming a reviewed, priced draft.\n\nShops can send a voice note in Kannada, Hindi, English, or a mix. The simulator accepts a generated fixture voice note, then shows the built-in transcription path without sending a real WhatsApp message.\n\nRead the transcript alongside the order. Patti matches approved aliases to catalogue packs. Lines show quantity, pack, and the shop's configured tier price.\n\nThe shop receives an itemised reply in its language. A correction can come back through the simulator, and the order moves forward only after the shop gives an explicit Confirm.\n\nIf a phrase is uncertain, a person opens the review item, reads the original phrase, picks the right SKU and pack, and approves the alias only after checking it.\n\nImport a catalogue from CSV and keep pack sizes, aliases, and stock beside each product. Price tiers have their own view, where the owner verifies a password before saving changes.\n\nPlan confirmed orders into a delivery run. Record each stop as delivered, partly delivered, or returned. Print pick lists and loading sheets as PDFs.\n\nTally sync is simulated, with visible statuses and retries for failed entries. Daily and beat reports summarize orders, keeping the demo separate from external accounting.\n\nDesigned and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+  "chapters": [
+    {
+      "id": "01",
+      "title": "Shops speak. Orders appear.",
+      "start": 0.0
+    },
+    {
+      "id": "02",
+      "title": "Shops just send a voice note",
+      "start": 14.74
+    },
+    {
+      "id": "03",
+      "title": "From voice to items in seconds",
+      "start": 29.96
+    },
+    {
+      "id": "04",
+      "title": "Every order confirmed in their language",
+      "start": 42.54
+    },
+    {
+      "id": "05",
+      "title": "Unsure items come to you",
+      "start": 56.32
+    },
+    {
+      "id": "06",
+      "title": "Your products, your prices",
+      "start": 69.9
+    },
+    {
+      "id": "07",
+      "title": "Batch orders into routes",
+      "start": 84.08
+    },
+    {
+      "id": "08",
+      "title": "Orders flow into Tally",
+      "start": 97.26
+    },
+    {
+      "id": "09",
+      "title": "Speak the list. We'll do the rest.",
+      "start": 111.0
+    }
+  ],
+  "clips": [
+    "/manus-storage/public/02-shops-just-send-a-voice-note_20908ba8.mp4",
+    "/manus-storage/public/03-from-voice-to-items-in-seconds_6db430de.mp4",
+    "/manus-storage/public/04-every-order-confirmed-in-their-language_6d597cae.mp4",
+    "/manus-storage/public/05-unsure-items-come-to-you_eddc5b7f.mp4",
+    "/manus-storage/public/06-your-products-your-prices_7d366a8a.mp4",
+    "/manus-storage/public/07-batch-orders-into-routes_79e71bbc.mp4",
+    "/manus-storage/public/08-orders-flow-into-tally_c295c92a.mp4"
+  ]
+}

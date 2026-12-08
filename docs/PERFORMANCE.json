@@ -1,0 +1,29 @@
+{
+  "scope": "Build bytes only, not measured browser network or Lighthouse",
+  "files": [
+    {
+      "file": "Login-Ci40vTxz.js",
+      "bytes": 14005,
+      "gzipBytes": 3429
+    },
+    {
+      "file": "ReportCharts-xL0GNZR5.js",
+      "bytes": 383755,
+      "gzipBytes": 105786
+    },
+    {
+      "file": "Workspace-DtG0J6ZA.js",
+      "bytes": 188199,
+      "gzipBytes": 38416
+    },
+    {
+      "file": "index-BPwLMoIG.js",
+      "bytes": 554704,
+      "gzipBytes": 176613
+    }
+  ],
+  "firstAuthenticatedTotalGzipBytes": 215029,
+  "budgetBytes": 240000,
+  "budgetPass": true,
+  "excludedOnDemand": "ReportCharts only loads on Reports; Login chunk loads on sign-in"
+}

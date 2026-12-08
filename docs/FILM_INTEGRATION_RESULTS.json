@@ -1,0 +1,51 @@
+{
+  "scope": "Focused phone/desktop player controls, real media metadata, chapter seek, transcript and seven guide clips. Actual uploaded bytes mirrored locally for direct-development tests; this is NOT a deployed gateway, CORS or byte-range serving test.",
+  "draft": true,
+  "results": [
+    {
+      "width": 390,
+      "status": "pass",
+      "duration": 125.525,
+      "sources": [
+        "/manus-storage/public/patti-product-film-720p_c0b0952b.mp4"
+      ],
+      "autoplay": false,
+      "tracks": [
+        {
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "kind": "chapters",
+          "default": false
+        }
+      ],
+      "chapterSeekStart": 97.26,
+      "guideClips": 7,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 1440,
+      "status": "pass",
+      "duration": 125.533,
+      "sources": [
+        "/manus-storage/public/patti-product-film-1080p_0b68f551.webm",
+        "/manus-storage/public/patti-product-film-1080p_15850c27.mp4"
+      ],
+      "autoplay": false,
+      "tracks": [
+        {
+          "kind": "captions",
+          "default": true
+        },
+        {
+          "kind": "chapters",
+          "default": false
+        }
+      ],
+      "chapterSeekStart": 97.26,
+      "guideClips": 7,
+      "uncaughtErrors": []
+    }
+  ]
+}

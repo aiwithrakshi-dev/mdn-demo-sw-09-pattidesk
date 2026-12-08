@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "source": "film/audio/*.wav",
+  "measured": false,
+  "fps": 30,
+  "gapSeconds": 0.75,
+  "scenes": [
+    { "id": "01", "file": "audio/01.wav", "durationSeconds": null, "startSeconds": 0, "endSeconds": null, "firstWordSeconds": 0, "beats": [] },
+    { "id": "02", "file": "audio/02.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "03", "file": "audio/03.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "04", "file": "audio/04.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "05", "file": "audio/05.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "06", "file": "audio/06.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "07", "file": "audio/07.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "08", "file": "audio/08.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] },
+    { "id": "09", "file": "audio/09.wav", "durationSeconds": null, "startSeconds": null, "endSeconds": null, "firstWordSeconds": null, "beats": [] }
+  ],
+  "notes": [
+    "Populate durationSeconds with ffprobe measurements. Transcript words are not timed in this preparation pass; beats remain descriptive until final STT is supplied.",
+    "Do not claim a sync pass until final speech-to-text timestamps are compared with the rendered picture.",
+    "Keep 0.5–1.2 seconds between chapters; no scene may start before the preceding audio has ended.",
+    "This is a template only; render.mjs refuses an unmeasured timeline."
+  ]
+}

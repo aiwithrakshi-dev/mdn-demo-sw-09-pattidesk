@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "product": "Patti",
+  "voice": {
+    "provider": "Manus",
+    "voiceId": "en-in-storyteller-1",
+    "language": "en-IN",
+    "accent": "Indian English",
+    "sampleRateHz": 48000,
+    "delivery": "warm, clear, confident, restrained pace; pronounce Patti as put-tee, Hubballi as hoo-buh-lee, kirana as kee-rah-nah, and Tally as tal-lee",
+    "audioFiles": "audio/{sceneId}.wav"
+  },
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "targetDurationSeconds": 110.5,
+    "durationRangeSeconds": [
+      100,
+      130
+    ]
+  },
+  "persistent": {
+    "logo": "Patti",
+    "badgeTitle": "mydesignnexus",
+    "badgeSubtitle": "mydesignnexus.in",
+    "credit": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/",
+    "contact": "WhatsApp Contact: +91 8861 241984"
+  },
+  "scenes": [
+    {
+      "id": "01",
+      "kind": "intro",
+      "nominalDurationSeconds": 13,
+      "chapterCounter": "01 / 08",
+      "route": "/app",
+      "eyebrow": "VOICE ORDERS FOR DISTRIBUTORS",
+      "headline": "Shops speak. Orders appear.",
+      "subline": "From a familiar voice note to a reviewed, priced order.",
+      "chips": [
+        "Kannada · Hindi · English",
+        "Simulator-safe fixture",
+        "Tally sync is simulated"
+      ],
+      "bullets": [
+        "Built-in audio transcription",
+        "A generated fixture transcript",
+        "A reviewed, priced draft"
+      ],
+      "highlight": {
+        "title": "Voice note to order in seconds",
+        "subtitle": "Review stays in the loop"
+      },
+      "screenClip": {
+        "route": "/app",
+        "label": "Today: transcript and priced order draft",
+        "capture": "real-app",
+        "anchor": "Voice note transcript"
+      },
+      "narration": "Welcome to Patti. Your shops just speak their order, and it lands in your system, priced and confirmed. This demo shows a generated fixture transcript becoming a reviewed, priced draft.",
+      "beats": [
+        {
+          "text": "Welcome to Patti. Your shops just speak their order, and it lands in your system, priced and confirmed.",
+          "event": "intro headline",
+          "target": "headline"
+        },
+        {
+          "text": "This demo shows a generated fixture transcript becoming a reviewed, priced draft.",
+          "event": "intro callout",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "02 / 08",
+      "route": "/app/simulator",
+      "eyebrow": "SPEAK THE ORDER",
+      "headline": "Shops just send a voice note",
+      "highlight": {
+        "title": "Kannada, Hindi, English or mixed",
+        "subtitle": "A generated fixture stays inside the simulator"
+      },
+      "bullets": [
+        "Built-in audio transcription",
+        "Generated fixture voice note",
+        "No real WhatsApp message"
+      ],
+      "screenClip": {
+        "route": "/app/simulator",
+        "label": "Simulator: select and send a fixture voice note",
+        "capture": "real-app",
+        "anchor": "Fixture voice notes"
+      },
+      "narration": "Shops can send a voice note in Kannada, Hindi, English, or a mix. The simulator accepts a generated fixture voice note, then shows the built-in transcription path without sending a real WhatsApp message.",
+      "beats": [
+        {
+          "text": "Shops can send a voice note in Kannada, Hindi, English, or a mix.",
+          "event": "simulator route appears",
+          "target": "headline"
+        },
+        {
+          "text": "The simulator accepts a generated fixture voice note, then shows the built-in transcription path without sending a real WhatsApp message.",
+          "event": "fixture voice note is selected",
+          "target": "browser"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "03 / 08",
+      "route": "/app",
+      "eyebrow": "UNDERSTOOD",
+      "headline": "From voice to items in seconds",
+      "highlight": {
+        "title": "Deterministic approved-alias matcher",
+        "subtitle": "Exact packs, quantities, and priced lines stay visible"
+      },
+      "bullets": [
+        "Read the original transcript phrase",
+        "Exact catalogue pack matching",
+        "Configured tier price before confirm"
+      ],
+      "screenClip": {
+        "route": "/app",
+        "label": "Today: transcript, exact pack, and priced lines",
+        "capture": "real-app",
+        "anchor": "Matched lines"
+      },
+      "narration": "Read the transcript alongside the order. Patti matches approved aliases to catalogue packs. Lines show quantity, pack, and the shop's configured tier price.",
+      "beats": [
+        {
+          "text": "Read the transcript alongside the order.",
+          "event": "chapter opens",
+          "target": "headline"
+        },
+        {
+          "text": "Patti matches approved aliases to catalogue packs. Lines show quantity, pack, and the shop's configured tier price.",
+          "event": "details",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "04 / 08",
+      "route": "/app/simulator",
+      "eyebrow": "CONFIRMED ON WHATSAPP",
+      "headline": "Every order confirmed in their language",
+      "highlight": {
+        "title": "Change it by just replying",
+        "subtitle": "Only an explicit shop Confirm moves it forward"
+      },
+      "bullets": [
+        "Itemised reply in their language",
+        "Correction through the simulator",
+        "Explicit shop confirmation"
+      ],
+      "screenClip": {
+        "route": "/app/simulator",
+        "label": "Simulator: revised reply and explicit confirmation state",
+        "capture": "real-app",
+        "anchor": "Simulator conversation"
+      },
+      "narration": "The shop receives an itemised reply in its language. A correction can come back through the simulator, and the order moves forward only after the shop gives an explicit Confirm.",
+      "beats": [
+        {
+          "text": "The shop receives an itemised reply in its language.",
+          "event": "draft reply settles in chat",
+          "target": "browser"
+        },
+        {
+          "text": "A correction can come back through the simulator, and the order moves forward only after the shop gives an explicit Confirm.",
+          "event": "edit and confirm state appears",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "05 / 08",
+      "route": "/app/review",
+      "eyebrow": "REVIEW DESK",
+      "headline": "Unsure items come to you",
+      "highlight": {
+        "title": "Every fix teaches a new name",
+        "subtitle": "Approve an alias only after a person checks it"
+      },
+      "bullets": [
+        "Read the original phrase",
+        "Pick the right SKU and pack",
+        "Approve the alias after review"
+      ],
+      "screenClip": {
+        "route": "/app/review",
+        "label": "Review: read phrase, pick SKU, approve alias",
+        "capture": "real-app",
+        "anchor": "Approve this phrase as a new alias"
+      },
+      "narration": "If a phrase is uncertain, a person opens the review item, reads the original phrase, picks the right SKU and pack, and approves the alias only after checking it.",
+      "beats": [
+        {
+          "text": "If a phrase is uncertain, a person opens the review item.",
+          "event": "review item enters",
+          "target": "headline"
+        },
+        {
+          "text": "The person reads the original phrase, picks the right SKU and pack, and approves the alias only after checking it.",
+          "event": "SKU picker and alias approval hold",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "06 / 08",
+      "route": "/app/catalog",
+      "eyebrow": "CATALOGUE & PRICES",
+      "headline": "Your products, your prices",
+      "highlight": {
+        "title": "CSV catalogue, aliases, and price tiers",
+        "subtitle": "Price lists live at /app/prices"
+      },
+      "bullets": [
+        "Import catalogue from CSV",
+        "Aliases and pack sizes stay visible",
+        "Price tiers in /app/prices"
+      ],
+      "screenClip": {
+        "route": "/app/catalog",
+        "label": "Catalogue: import CSV and open price lists",
+        "capture": "real-app",
+        "anchor": "Import CSV"
+      },
+      "narration": "Import a catalogue from CSV and keep pack sizes, aliases, and stock beside each product. Price tiers have their own view, where the owner verifies a password before saving changes.",
+      "beats": [
+        {
+          "text": "Import a catalogue from CSV and keep pack sizes, aliases, and stock beside each product.",
+          "event": "chapter starts",
+          "target": "headline"
+        },
+        {
+          "text": "Price tiers have their own view, where the owner verifies a password before saving changes.",
+          "event": "feature details",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "07 / 08",
+      "route": "/app/runs",
+      "eyebrow": "DELIVERY RUNS",
+      "headline": "Batch orders into routes",
+      "highlight": {
+        "title": "Pick lists and a driver view",
+        "subtitle": "Plan confirmed orders; record each stop"
+      },
+      "bullets": [
+        "Plan confirmed orders into a run",
+        "Record delivery status per stop",
+        "Print pick lists and loading sheets"
+      ],
+      "screenClip": {
+        "route": "/app/runs",
+        "label": "Runs: plan, stop status, and PDFs",
+        "capture": "real-app",
+        "anchor": "Plan tomorrow’s runs"
+      },
+      "narration": "Plan confirmed orders into a delivery run. Record each stop as delivered, partly delivered, or returned. Print pick lists and loading sheets as PDFs.",
+      "beats": [
+        {
+          "text": "Plan confirmed orders into a delivery run.",
+          "event": "chapter opens",
+          "target": "headline"
+        },
+        {
+          "text": "Record each stop as delivered, partly delivered, or returned. Print pick lists and loading sheets as PDFs.",
+          "event": "details",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "kind": "chapter",
+      "nominalDurationSeconds": 12.5,
+      "chapterCounter": "08 / 08",
+      "route": "/app/tally",
+      "eyebrow": "TALLY & INSIGHTS",
+      "headline": "Orders flow into Tally",
+      "highlight": {
+        "title": "Simulated sync and daily reports",
+        "subtitle": "Retry is visible; usual-order watch is not in this build"
+      },
+      "bullets": [
+        "Simulated sync status and retry",
+        "Daily and beat reports",
+        "No live accounting credentials"
+      ],
+      "screenClip": {
+        "route": "/app/tally",
+        "label": "Tally: simulated retry beside daily and beat reports",
+        "capture": "real-app",
+        "anchor": "Tally bridge · Simulator mode"
+      },
+      "narration": "Tally sync is simulated, with visible statuses and retries for failed entries. Daily and beat reports summarize orders, keeping the demo separate from external accounting.",
+      "beats": [
+        {
+          "text": "Tally sync is simulated, with visible statuses and retries for failed entries.",
+          "event": "chapter opens",
+          "target": "headline"
+        },
+        {
+          "text": "Daily and beat reports summarize orders, keeping the demo separate from external accounting.",
+          "event": "details",
+          "target": "highlight"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "kind": "outro",
+      "nominalDurationSeconds": 10.5,
+      "chapterCounter": "",
+      "route": "/",
+      "eyebrow": "CONTACT",
+      "headline": "Speak the list. We'll do the rest.",
+      "subline": "Kirana stores · Distributors · Salesmen | Kannada, Hindi, English and everything in between",
+      "highlight": {
+        "title": "WhatsApp Contact: +91 8861 241984 · Start Free Today",
+        "subtitle": "Design & developed by mydesignnexus — https://www.mydesignnexus.in/"
+      },
+      "bullets": [
+        "Built for kirana order desks",
+        "Demo WhatsApp and Tally are labelled",
+        "WhatsApp: +91 8861 241984"
+      ],
+      "screenClip": {
+        "route": "/",
+        "label": "Contact outro",
+        "capture": "brand-scene"
+      },
+      "narration": "Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+      "beats": [
+        {
+          "text": "Designed and developed by MyDesignNexus.",
+          "event": "credit line appears",
+          "target": "credit"
+        },
+        {
+          "text": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+          "event": "contact pill holds through fade",
+          "target": "highlight"
+        }
+      ]
+    }
+  ]
+}

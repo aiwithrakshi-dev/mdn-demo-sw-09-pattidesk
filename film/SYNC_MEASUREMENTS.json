@@ -1,0 +1,345 @@
+{
+  "status": "draft_sync_not_accepted",
+  "source": "Native Manus final-mix word transcription; no source timing offsets applied",
+  "normalization": "Lowercase ASCII alphanumeric tokens; punctuation removed, no spelling/number/brand equivalence substitutions",
+  "referenceWords": 254,
+  "recognizedWords": 244,
+  "editDistance": 21,
+  "wordErrorRate": 0.08267716535433071,
+  "rawWerUnderFivePercent": false,
+  "interpretation": "STT collapses the spoken phone digits into one numeric token and recognizes Paati/catalog/My Design Nexus. These lexical differences can overstate audible narration errors; no score was silently normalized to force a pass.",
+  "changes": [
+    {
+      "kind": "substitution",
+      "expected": "patti",
+      "heard": "paati"
+    },
+    {
+      "kind": "substitution",
+      "expected": "patti",
+      "heard": "paati"
+    },
+    {
+      "kind": "substitution",
+      "expected": "catalogue",
+      "heard": "catalog"
+    },
+    {
+      "kind": "substitution",
+      "expected": "itemised",
+      "heard": "itemized"
+    },
+    {
+      "kind": "substitution",
+      "expected": "catalogue",
+      "heard": "catalog"
+    },
+    {
+      "kind": "insertion",
+      "heard": "my"
+    },
+    {
+      "kind": "insertion",
+      "heard": "design"
+    },
+    {
+      "kind": "substitution",
+      "expected": "mydesignnexus",
+      "heard": "nexus"
+    },
+    {
+      "kind": "deletion",
+      "expected": "plus"
+    },
+    {
+      "kind": "deletion",
+      "expected": "nine"
+    },
+    {
+      "kind": "deletion",
+      "expected": "one"
+    },
+    {
+      "kind": "deletion",
+      "expected": "eight"
+    },
+    {
+      "kind": "deletion",
+      "expected": "eight"
+    },
+    {
+      "kind": "deletion",
+      "expected": "six"
+    },
+    {
+      "kind": "deletion",
+      "expected": "one"
+    },
+    {
+      "kind": "deletion",
+      "expected": "two"
+    },
+    {
+      "kind": "deletion",
+      "expected": "four"
+    },
+    {
+      "kind": "deletion",
+      "expected": "one"
+    },
+    {
+      "kind": "deletion",
+      "expected": "nine"
+    },
+    {
+      "kind": "deletion",
+      "expected": "eight"
+    },
+    {
+      "kind": "substitution",
+      "expected": "four",
+      "heard": "918861241984"
+    }
+  ],
+  "beats": [
+    {
+      "scene": "01",
+      "beat": 1,
+      "event": "intro headline",
+      "expectedWords": "Welcome to Patti. Your shops just speak their order, and it lands in your system, priced and confirmed.",
+      "expectedIndex": 0,
+      "sceneCutSeconds": 0.0,
+      "actualFirstWordSeconds": 0.4,
+      "actualFirstWord": "welcome",
+      "chapterOffsetMs": 400,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "01",
+      "beat": 2,
+      "event": "intro callout",
+      "expectedWords": "This demo shows a generated fixture transcript becoming a reviewed, priced draft.",
+      "expectedIndex": 18,
+      "sceneCutSeconds": 0.0,
+      "actualFirstWordSeconds": 8.18,
+      "actualFirstWord": "this",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "02",
+      "beat": 1,
+      "event": "simulator route appears",
+      "expectedWords": "Shops can send a voice note in Kannada, Hindi, English, or a mix.",
+      "expectedIndex": 30,
+      "sceneCutSeconds": 14.74,
+      "actualFirstWordSeconds": 15.12,
+      "actualFirstWord": "shops",
+      "chapterOffsetMs": 380,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "02",
+      "beat": 2,
+      "event": "fixture voice note is selected",
+      "expectedWords": "The simulator accepts a generated fixture voice note, then shows the built-in transcription path without sending a real WhatsApp message.",
+      "expectedIndex": 43,
+      "sceneCutSeconds": 14.74,
+      "actualFirstWordSeconds": 20.42,
+      "actualFirstWord": "the",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "03",
+      "beat": 1,
+      "event": "chapter opens",
+      "expectedWords": "Read the transcript alongside the order.",
+      "expectedIndex": 64,
+      "sceneCutSeconds": 29.96,
+      "actualFirstWordSeconds": 30.32,
+      "actualFirstWord": "read",
+      "chapterOffsetMs": 360,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "03",
+      "beat": 2,
+      "event": "details",
+      "expectedWords": "Patti matches approved aliases to catalogue packs. Lines show quantity, pack, and the shop's configured tier price.",
+      "expectedIndex": 70,
+      "sceneCutSeconds": 29.96,
+      "actualFirstWordSeconds": 33.26,
+      "actualFirstWord": "paati",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "04",
+      "beat": 1,
+      "event": "draft reply settles in chat",
+      "expectedWords": "The shop receives an itemised reply in its language.",
+      "expectedIndex": 88,
+      "sceneCutSeconds": 42.54,
+      "actualFirstWordSeconds": 42.92,
+      "actualFirstWord": "the",
+      "chapterOffsetMs": 380,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "04",
+      "beat": 2,
+      "event": "edit and confirm state appears",
+      "expectedWords": "A correction can come back through the simulator, and the order moves forward only after the shop gives an explicit Confirm.",
+      "expectedIndex": 97,
+      "sceneCutSeconds": 42.54,
+      "actualFirstWordSeconds": 47.26,
+      "actualFirstWord": "a",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "05",
+      "beat": 1,
+      "event": "review item enters",
+      "expectedWords": "If a phrase is uncertain, a person opens the review item.",
+      "expectedIndex": 118,
+      "sceneCutSeconds": 56.32,
+      "actualFirstWordSeconds": 56.74,
+      "actualFirstWord": "if",
+      "chapterOffsetMs": 420,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "05",
+      "beat": 2,
+      "event": "SKU picker and alias approval hold",
+      "expectedWords": "The person reads the original phrase, picks the right SKU and pack, and approves the alias only after checking it.",
+      "expectedIndex": 129,
+      "sceneCutSeconds": 56.32,
+      "actualFirstWordSeconds": 61.42,
+      "actualFirstWord": "reads",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "06",
+      "beat": 1,
+      "event": "chapter starts",
+      "expectedWords": "Import a catalogue from CSV and keep pack sizes, aliases, and stock beside each product.",
+      "expectedIndex": 147,
+      "sceneCutSeconds": 69.9,
+      "actualFirstWordSeconds": 70.32,
+      "actualFirstWord": "import",
+      "chapterOffsetMs": 420,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "06",
+      "beat": 2,
+      "event": "feature details",
+      "expectedWords": "Price tiers have their own view, where the owner verifies a password before saving changes.",
+      "expectedIndex": 162,
+      "sceneCutSeconds": 69.9,
+      "actualFirstWordSeconds": 77.9,
+      "actualFirstWord": "price",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "07",
+      "beat": 1,
+      "event": "chapter opens",
+      "expectedWords": "Plan confirmed orders into a delivery run.",
+      "expectedIndex": 177,
+      "sceneCutSeconds": 84.08,
+      "actualFirstWordSeconds": 84.42,
+      "actualFirstWord": "plan",
+      "chapterOffsetMs": 340,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "07",
+      "beat": 2,
+      "event": "details",
+      "expectedWords": "Record each stop as delivered, partly delivered, or returned. Print pick lists and loading sheets as PDFs.",
+      "expectedIndex": 184,
+      "sceneCutSeconds": 84.08,
+      "actualFirstWordSeconds": 87.88,
+      "actualFirstWord": "record",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "08",
+      "beat": 1,
+      "event": "chapter opens",
+      "expectedWords": "Tally sync is simulated, with visible statuses and retries for failed entries.",
+      "expectedIndex": 201,
+      "sceneCutSeconds": 97.26,
+      "actualFirstWordSeconds": 97.64,
+      "actualFirstWord": "tally",
+      "chapterOffsetMs": 380,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "08",
+      "beat": 2,
+      "event": "details",
+      "expectedWords": "Daily and beat reports summarize orders, keeping the demo separate from external accounting.",
+      "expectedIndex": 213,
+      "sceneCutSeconds": 97.26,
+      "actualFirstWordSeconds": 104.32,
+      "actualFirstWord": "daily",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "09",
+      "beat": 1,
+      "event": "credit line appears",
+      "expectedWords": "Designed and developed by MyDesignNexus.",
+      "expectedIndex": 226,
+      "sceneCutSeconds": 111.0,
+      "actualFirstWordSeconds": 111.36,
+      "actualFirstWord": "designed",
+      "chapterOffsetMs": 360,
+      "chapterOnsetStatus": "fail",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    },
+    {
+      "scene": "09",
+      "beat": 2,
+      "event": "contact pill holds through fade",
+      "expectedWords": "Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.",
+      "expectedIndex": 231,
+      "sceneCutSeconds": 111.0,
+      "actualFirstWordSeconds": 115.16,
+      "actualFirstWord": "contact",
+      "chapterOffsetMs": null,
+      "chapterOnsetStatus": "not_applicable",
+      "visualActionStatus": "UNMEASURED: no word-aligned click/bullet/highlight recording"
+    }
+  ],
+  "limitations": [
+    "Native word timestamps have not been independently hand-aligned",
+    "All click/bullet/highlight visual offsets remain unmeasured",
+    "Full feature coverage and per-frame badge/OCR gates remain open"
+  ]
+}

@@ -1,0 +1,40 @@
+WEBVTT
+
+NOTE Captions are generated from the approved narration script; replace beat times with measured STT timestamps when available.
+
+1
+00:00:00.000 --> 00:00:14.240
+Welcome to Patti. Your shops just speak their order, and it lands in your system, priced and confirmed. This demo shows a generated fixture transcript becoming a reviewed, priced draft.
+
+2
+00:00:14.740 --> 00:00:29.460
+Shops can send a voice note in Kannada, Hindi, English, or a mix. The simulator accepts a generated fixture voice note, then shows the built-in transcription path without sending a real WhatsApp message.
+
+3
+00:00:29.960 --> 00:00:42.040
+Read the transcript alongside the order. Patti matches approved aliases to catalogue packs. Lines show quantity, pack, and the shop's configured tier price.
+
+4
+00:00:42.540 --> 00:00:55.820
+The shop receives an itemised reply in its language. A correction can come back through the simulator, and the order moves forward only after the shop gives an explicit Confirm.
+
+5
+00:00:56.320 --> 00:01:09.400
+If a phrase is uncertain, a person opens the review item, reads the original phrase, picks the right SKU and pack, and approves the alias only after checking it.
+
+6
+00:01:09.900 --> 00:01:23.580
+Import a catalogue from CSV and keep pack sizes, aliases, and stock beside each product. Price tiers have their own view, where the owner verifies a password before saving changes.
+
+7
+00:01:24.080 --> 00:01:36.760
+Plan confirmed orders into a delivery run. Record each stop as delivered, partly delivered, or returned. Print pick lists and loading sheets as PDFs.
+
+8
+00:01:37.260 --> 00:01:50.500
+Tally sync is simulated, with visible statuses and retries for failed entries. Daily and beat reports summarize orders, keeping the demo separate from external accounting.
+
+9
+00:01:51.000 --> 00:02:05.520
+Designed and developed by MyDesignNexus. Contact us on WhatsApp at plus nine one, eight eight six one, two four one nine eight four, to get started free today.
+

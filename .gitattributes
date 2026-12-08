@@ -1,0 +1,12 @@
+# Patti · Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+*.pdf binary
+*.png binary
+*.webp binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.webm binary
+*.woff2 binary
+# VTT cue terminators and raw FFmpeg output are intentional generated formatting.
+*.vtt -whitespace
+film/LOUDNESS_REPORT.txt -whitespace

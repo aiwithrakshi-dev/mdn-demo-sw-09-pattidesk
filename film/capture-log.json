@@ -1,0 +1,449 @@
+{
+  "baseURL": "http://127.0.0.1:3000",
+  "viewport": {
+    "width": 1440,
+    "height": 934
+  },
+  "capturedAt": "2026-12-04T09:04:28.805Z",
+  "headless": true,
+  "recordVideo": true,
+  "allowMutations": false,
+  "safety": "Real app routes only; no request interception, mock data, or fabricated UI.",
+  "actions": [
+    {
+      "sceneId": "01",
+      "route": "/app",
+      "requestedLabel": "Today: transcript and priced order draft",
+      "anchor": "Voice note transcript",
+      "startedAt": "2026-12-04T09:03:33.373Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:03:39.221Z",
+          "requested": "http://127.0.0.1:3000/app",
+          "pathName": "/app",
+          "elapsedMs": 5848
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:03:39.255Z",
+          "label": "Today route",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:39.268Z",
+          "label": "Voice note transcript",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:03:39.286Z",
+          "label": "Matched lines",
+          "count": 1,
+          "visible": true
+        }
+      ],
+      "actions": [],
+      "screenshots": [
+        "captures/01.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner FRIDAY, 4 DECEMBER 2026 Good morning, keep the desk moving. A focused view of orders that need a human decision today. Refresh Orders today 50 Live from the order desk Awaiting confirmation — Shop confirmation is next Needs review 26 Fastest win on the desk Confirmed value ₹1,575.00 45 confirmed orders Live inbox Latest conversations and order state View all QA consent test 09:00:19 Order conversation awaiting_confirmation 4 Dec, 9:01 am QA consent test 09:00:19 Order conversation awaiting_confirmation 4 Dec, 9:01 am QA consent test 09:00:19 Order conversation p",
+      "finalURL": "http://127.0.0.1:3000/app",
+      "elapsedMs": 6008,
+      "finishedAt": "2026-12-04T09:03:39.381Z"
+    },
+    {
+      "sceneId": "02",
+      "route": "/app/simulator",
+      "requestedLabel": "Simulator: select and send a fixture voice note",
+      "anchor": "Fixture voice notes",
+      "startedAt": "2026-12-04T09:03:40.790Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:03:45.603Z",
+          "requested": "http://127.0.0.1:3000/app/simulator",
+          "pathName": "/app/simulator",
+          "elapsedMs": 4813
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:03:45.625Z",
+          "label": "Shop conversation selector",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:45.653Z",
+          "label": "Fixture voice-note selector",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:03:45.661Z",
+          "label": "Simulator safety label",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:45.683Z",
+          "label": "Send fixture",
+          "count": 1,
+          "visible": true
+        }
+      ],
+      "actions": [
+        {
+          "at": "2026-12-04T09:03:45.649Z",
+          "label": "Shop conversation selector",
+          "action": "observed-first-real-option",
+          "value": "retailer-001"
+        },
+        {
+          "at": "2026-12-04T09:03:45.683Z",
+          "label": "Send fixture",
+          "action": "observed-only",
+          "mutate": true,
+          "allowed": false
+        }
+      ],
+      "screenshots": [
+        "captures/02.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner SIMULATOR · NO REAL WHATSAPP MESSAGES ARE SENT Try a shop conversation Use the same inbound pipeline as the live adapter. Record a browser voice note or type an order. S Choose a shop Simulator conversation Pick a retailer to load their thread. ACT AS A RETAILER Shop conversation Select a seeded shop Basaveshwar Nagar Stores 1 Basaveshwar Nagar Stores 101 Basaveshwar Nagar Stores 105 Basaveshwar Nagar Stores 109 Basaveshwar Nagar Stores 113 Basaveshwar Nagar Stores 117 Basaveshwar Nagar Stores 13 Basaveshwar Nagar Stores 17 Basaveshwar Nagar Stores 21 Basaveshwa",
+      "finalURL": "http://127.0.0.1:3000/app/simulator",
+      "elapsedMs": 4992,
+      "finishedAt": "2026-12-04T09:03:45.782Z"
+    },
+    {
+      "sceneId": "03",
+      "route": "/app",
+      "requestedLabel": "Today: transcript, exact pack, and priced lines",
+      "anchor": "Matched lines",
+      "startedAt": "2026-12-04T09:03:47.080Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:03:52.933Z",
+          "requested": "http://127.0.0.1:3000/app",
+          "pathName": "/app",
+          "elapsedMs": 5853
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:03:52.940Z",
+          "label": "Voice note transcript",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:03:52.977Z",
+          "label": "Matched lines",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:52.986Z",
+          "label": "Configured price line",
+          "count": 4,
+          "visible": true
+        }
+      ],
+      "actions": [],
+      "screenshots": [
+        "captures/03.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner FRIDAY, 4 DECEMBER 2026 Good morning, keep the desk moving. A focused view of orders that need a human decision today. Refresh Orders today 50 Live from the order desk Awaiting confirmation — Shop confirmation is next Needs review 26 Fastest win on the desk Confirmed value ₹1,575.00 45 confirmed orders Live inbox Latest conversations and order state View all QA consent test 09:00:19 Order conversation awaiting_confirmation 4 Dec, 9:01 am QA consent test 09:00:19 Order conversation awaiting_confirmation 4 Dec, 9:01 am QA consent test 09:00:19 Order conversation p",
+      "finalURL": "http://127.0.0.1:3000/app",
+      "elapsedMs": 6012,
+      "finishedAt": "2026-12-04T09:03:53.092Z"
+    },
+    {
+      "sceneId": "04",
+      "route": "/app/simulator",
+      "requestedLabel": "Simulator: revised reply and explicit confirmation state",
+      "anchor": "Simulator conversation",
+      "startedAt": "2026-12-04T09:03:54.462Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:03:59.218Z",
+          "requested": "http://127.0.0.1:3000/app/simulator",
+          "pathName": "/app/simulator",
+          "elapsedMs": 4756
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:03:59.242Z",
+          "label": "Shop conversation selector",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:59.269Z",
+          "label": "Simulator conversation",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:03:59.282Z",
+          "label": "Explicit confirmation control",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:03:59.290Z",
+          "label": "Simulator safety label",
+          "count": 1,
+          "visible": true
+        }
+      ],
+      "actions": [
+        {
+          "at": "2026-12-04T09:03:59.258Z",
+          "label": "Shop conversation selector",
+          "action": "observed-first-real-option",
+          "value": "retailer-001"
+        }
+      ],
+      "screenshots": [
+        "captures/04.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner SIMULATOR · NO REAL WHATSAPP MESSAGES ARE SENT Try a shop conversation Use the same inbound pipeline as the live adapter. Record a browser voice note or type an order. S Choose a shop Simulator conversation Pick a retailer to load their thread. ACT AS A RETAILER Shop conversation Select a seeded shop Basaveshwar Nagar Stores 1 Basaveshwar Nagar Stores 101 Basaveshwar Nagar Stores 105 Basaveshwar Nagar Stores 109 Basaveshwar Nagar Stores 113 Basaveshwar Nagar Stores 117 Basaveshwar Nagar Stores 13 Basaveshwar Nagar Stores 17 Basaveshwar Nagar Stores 21 Basaveshwa",
+      "finalURL": "http://127.0.0.1:3000/app/simulator",
+      "elapsedMs": 4913,
+      "finishedAt": "2026-12-04T09:03:59.375Z"
+    },
+    {
+      "sceneId": "05",
+      "route": "/app/review",
+      "requestedLabel": "Review: read phrase, pick SKU, approve alias",
+      "anchor": "Approve this phrase as a new alias",
+      "startedAt": "2026-12-04T09:04:00.820Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:04:06.081Z",
+          "requested": "http://127.0.0.1:3000/app/review",
+          "pathName": "/app/review",
+          "elapsedMs": 5261
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:04:06.110Z",
+          "label": "Review desk",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:06.129Z",
+          "label": "Read original phrase",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:04:06.135Z",
+          "label": "SKU picker",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:06.144Z",
+          "label": "Human alias approval checkbox",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:06.167Z",
+          "label": "Resolve item",
+          "count": 1,
+          "visible": true
+        }
+      ],
+      "actions": [
+        {
+          "at": "2026-12-04T09:04:06.129Z",
+          "label": "Read original phrase",
+          "action": "observed-only",
+          "mutate": false,
+          "allowed": false
+        }
+      ],
+      "screenshots": [
+        "captures/05.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner HUMAN-IN-THE-LOOP MATCHING Review desk One unsure mention at a time. Choose the right SKU, then approve the learning only when you’re certain. 26 in queue 1 Basaveshwar Nagar Stores 69 1 Vijaya Staples 10 pcs Low 2 Dharwad Daily Needs 59 3 Vijaya Detergents 10 pcs Low 3 Dharwad Daily Needs 79 3 Vijaya Detergents 10 pcs Low 4 Old Hubli Kirana 90 2 Udaya Edible oils 12 pack Low 5 Basaveshwar Nagar Stores 101 1 Surya Gold Beverages 250 g Low 6 Malleswaram Mart 112 4 Nandi Personal care 500 g Low 7 Dharwad Daily Needs 3 3 Kaveri Biscuits 1 kg Low 8 Old Hubli Kirana ",
+      "finalURL": "http://127.0.0.1:3000/app/review",
+      "elapsedMs": 5458,
+      "finishedAt": "2026-12-04T09:04:06.278Z"
+    },
+    {
+      "sceneId": "06",
+      "route": "/app/catalog",
+      "requestedLabel": "Catalogue: import CSV and open price lists",
+      "anchor": "Import CSV",
+      "startedAt": "2026-12-04T09:04:07.519Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:04:12.895Z",
+          "requested": "http://127.0.0.1:3000/app/catalog",
+          "pathName": "/app/catalog",
+          "elapsedMs": 5376
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:04:12.961Z",
+          "label": "Import CSV",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:12.978Z",
+          "label": "Catalogue aliases",
+          "count": 2,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:12.986Z",
+          "label": "Prices navigation",
+          "count": 0,
+          "visible": false
+        }
+      ],
+      "actions": [],
+      "screenshots": [
+        "captures/06.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner PRODUCT TRUTH Catalog SKUs, pack sizes, aliases and prices that keep matching honest. Import CSV Add SKU Export Active SKUs 100 products in this workspace SKU PRODUCT PACK PRICE STOCK ALIASES SKU-0001 Surya Gold sunflower oil 1 L Surya Gold 1 L ₹0.00 low_stock — SKU-0002 Nandi biscuits 500 g Nandi 500 g ₹0.00 in_stock — SKU-0003 Kaveri sugar 1 kg Kaveri 1 kg ₹0.00 in_stock — SKU-0004 Shubra Snacks 1 L Shubra 1 L ₹0.00 in_stock — SKU-0005 Malnad Beverages 2 L Malnad 2 L ₹0.00 in_stock — SKU-0006 HalliFresh Soaps 5 L HalliFresh 5 L ₹0.00 in_stock — SKU-0007 Bharat",
+      "finalURL": "http://127.0.0.1:3000/app/catalog",
+      "elapsedMs": 5560,
+      "finishedAt": "2026-12-04T09:04:13.079Z"
+    },
+    {
+      "sceneId": "07",
+      "route": "/app/runs",
+      "requestedLabel": "Runs: plan, stop status, and PDFs",
+      "anchor": "Plan tomorrow’s runs",
+      "startedAt": "2026-12-04T09:04:14.566Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:04:19.530Z",
+          "requested": "http://127.0.0.1:3000/app/runs",
+          "pathName": "/app/runs",
+          "elapsedMs": 4964
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:04:19.550Z",
+          "label": "Existing persisted run card",
+          "count": 2,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:19.558Z",
+          "label": "Actual driver label",
+          "count": 3,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:19.564Z",
+          "label": "Run status",
+          "count": 2,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:19.575Z",
+          "label": "Stop/status action",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:04:19.578Z",
+          "label": "Run PDF control",
+          "count": 0,
+          "visible": false
+        }
+      ],
+      "actions": [],
+      "screenshots": [
+        "captures/07.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner TOMORROW’S MOVEMENT Delivery runs Group confirmed orders by beat, load by capacity, then hand the phone to the driver. Plan tomorrow’s runs 3299de09-2863-462a-9c6c-d59daf03ee7a complete Vehicle not assigned Delivery date not set · Demo driver Capacity — / — — stops — orders — beat Open run b62a7c76-75ac-4480-bca6-2d30d7319545 planned Vehicle not assigned Delivery date not set · Demo driver Capacity — / — — stops — orders — beat Open run",
+      "driverText": "Delivery date not set · Demo driver",
+      "finalURL": "http://127.0.0.1:3000/app/runs",
+      "elapsedMs": 5077,
+      "finishedAt": "2026-12-04T09:04:19.644Z"
+    },
+    {
+      "sceneId": "08",
+      "route": "/app/tally",
+      "requestedLabel": "Tally: simulated retry beside daily and beat reports",
+      "anchor": "Tally bridge · Simulator mode",
+      "startedAt": "2026-12-04T09:04:21.049Z",
+      "navigation": [
+        {
+          "at": "2026-12-04T09:04:25.809Z",
+          "requested": "http://127.0.0.1:3000/app/tally",
+          "pathName": "/app/tally",
+          "elapsedMs": 4760
+        },
+        {
+          "at": "2026-12-04T09:04:26.532Z",
+          "route": "/app/reports",
+          "finalURL": "http://127.0.0.1:3000/app/reports"
+        }
+      ],
+      "observations": [
+        {
+          "at": "2026-12-04T09:04:25.834Z",
+          "label": "Tally bridge simulator label",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:25.841Z",
+          "label": "Simulated sync",
+          "count": 1,
+          "visible": true
+        },
+        {
+          "at": "2026-12-04T09:04:25.849Z",
+          "label": "Retry failed sync",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:04:26.557Z",
+          "label": "Daily/status reports",
+          "count": 0,
+          "visible": false
+        },
+        {
+          "at": "2026-12-04T09:04:26.559Z",
+          "label": "Beat/source report",
+          "count": 0,
+          "visible": false
+        }
+      ],
+      "actions": [
+        {
+          "at": "2026-12-04T09:04:25.849Z",
+          "label": "Retry failed sync",
+          "action": "observed-only",
+          "mutate": true,
+          "allowed": false
+        }
+      ],
+      "screenshots": [
+        "captures/08.png"
+      ],
+      "bodyExcerpt": "Patti Order desk SM Sri Manjunatha Agencies Town not set DESK Review Orders Retailers Catalog Runs Reports WORKSPACE Simulator Tally Activity Settings TOOLS Prices Beats Message templates Team About Patti Design & developed by mydesignnexus — https://www.mydesignnexus.in/ WhatsApp Contact: +91 8861 241984 K Open simulator O Owner Demo mode Simulator messages are safe to test — no real WhatsApp messages are sent. ACCOUNTS Tally sync Simulated by default. Every post is visible, retryable and never silently marked as sent. Refresh log Tally bridge · Simulator mode No live vouchers are posted until the distributor connects a bridge. Simulated ORDER STATUS ATTEMPTS RESPONSE 0c3e4e3a-a17f-4590-bcd7-ab698158bc17 queued 0 Queued for simulated Tally sync",
+      "finalURL": "http://127.0.0.1:3000/app/tally",
+      "elapsedMs": 7434,
+      "finishedAt": "2026-12-04T09:04:28.483Z"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "draft": true,
+  "assets": {
+    "film/patti-product-film-1080p.mp4": "/manus-storage/public/patti-product-film-1080p_15850c27.mp4",
+    "film/patti-product-film-720p.mp4": "/manus-storage/public/patti-product-film-720p_c0b0952b.mp4",
+    "film/patti-product-film-1080p.webm": "/manus-storage/public/patti-product-film-1080p_0b68f551.webm",
+    "film/poster.webp": "/manus-storage/public/poster_aecf70f4.webp",
+    "film/captions.en.vtt": "/manus-storage/public/captions.en_2c568702.vtt",
+    "film/chapters.vtt": "/manus-storage/public/chapters_bb3ade78.vtt",
+    "film/transcript.md": "/manus-storage/public/transcript_11bd21de.md",
+    "film/clips/02-shops-just-send-a-voice-note.mp4": "/manus-storage/public/02-shops-just-send-a-voice-note_20908ba8.mp4",
+    "film/clips/03-from-voice-to-items-in-seconds.mp4": "/manus-storage/public/03-from-voice-to-items-in-seconds_6db430de.mp4",
+    "film/clips/04-every-order-confirmed-in-their-language.mp4": "/manus-storage/public/04-every-order-confirmed-in-their-language_6d597cae.mp4",
+    "film/clips/05-unsure-items-come-to-you.mp4": "/manus-storage/public/05-unsure-items-come-to-you_eddc5b7f.mp4",
+    "film/clips/06-your-products-your-prices.mp4": "/manus-storage/public/06-your-products-your-prices_7d366a8a.mp4",
+    "film/clips/07-batch-orders-into-routes.mp4": "/manus-storage/public/07-batch-orders-into-routes_79e71bbc.mp4",
+    "film/clips/08-orders-flow-into-tally.mp4": "/manus-storage/public/08-orders-flow-into-tally_c295c92a.mp4"
+  }
+}

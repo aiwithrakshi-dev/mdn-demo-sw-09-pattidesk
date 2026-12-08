@@ -1,0 +1,63 @@
+{
+  "status": "pass",
+  "scope": "Selected API records survived a controlled managed development-server restart; not the complete every-mutation suite",
+  "filmMetadataStorage": "client/public/film.json is a local file: its unchanged SHA does not establish database videos metadata or object-storage persistence",
+  "snapshot": {
+    "order": {
+      "id": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+      "status": "partly_delivered",
+      "totalPaise": 85901,
+      "lines": [
+        {
+          "id": "50f35823-4d2b-40da-8fdd-2d68b89f9465",
+          "skuId": "sku-0002",
+          "quantity": 1,
+          "lineTotalPaise": 25256
+        },
+        {
+          "id": "7bc633a7-4939-47ea-9b9e-7b8ae10a5282",
+          "skuId": "sku-0003",
+          "quantity": 5,
+          "lineTotalPaise": 18525
+        },
+        {
+          "id": "ad043a7b-764d-44a3-b012-8fb561930558",
+          "skuId": "sku-0001",
+          "quantity": 2,
+          "lineTotalPaise": 42120
+        }
+      ],
+      "eventCount": 2
+    },
+    "retailer": {
+      "id": "e5215acf-f83c-48cf-9d50-7850c34e9f4e",
+      "shopName": "QA consent test 09:00:19",
+      "optedOutAt": "2026-12-04T09:01:09.000Z"
+    },
+    "run": {
+      "id": "3299de09-2863-462a-9c6c-d59daf03ee7a",
+      "status": "complete",
+      "stops": [
+        {
+          "id": "f4c7df50-7aa1-4d1e-b818-2d1f349ae10f",
+          "orderId": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+          "status": "partly",
+          "reason": "QA demo: one packet returned"
+        }
+      ]
+    },
+    "learnedAlias": {
+      "id": "c8ca3510-64c5-460b-988e-784f1a1074c5",
+      "text": "auditbhjgdheifcahj",
+      "status": "approved",
+      "skuId": "sku-0002"
+    },
+    "tally": {
+      "id": "b6ef7276-0cec-4074-90f7-03e45d8a315d",
+      "status": "synced",
+      "attempts": 2
+    },
+    "filmMetadataSha256": "e161c6bcf1e0e6613775c775bb4314626c9e7c371a633e3cd8173ad4d79cdb62"
+  },
+  "pdfBytes": 2113
+}

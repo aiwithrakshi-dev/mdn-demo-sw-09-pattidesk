@@ -1,0 +1,92 @@
+{
+  "scope": "Real managed-server flows using one newly created, labelled QA Accounts user; only the loading/network-abort case uses controlled request interception. No existing user password was changed. QA account retained for traceability; all token URLs omitted.",
+  "qaEmail": "qa-auth-layout-1796380670203@patti.demo",
+  "checks": [
+    {
+      "name": "email blur validation and empty password focus",
+      "pass": true
+    },
+    {
+      "name": "password reveal is keyboard operable without changing the value",
+      "pass": true
+    },
+    {
+      "name": "demo disclosure exposes all seven seeded roles and prefills only",
+      "pass": true
+    },
+    {
+      "name": "loading disables resubmit; network failure explains retry",
+      "pass": true
+    },
+    {
+      "name": "signup rejects external invitation URLs",
+      "pass": true
+    },
+    {
+      "name": "owner creates a labelled QA invitation using the real server",
+      "pass": true
+    },
+    {
+      "name": "signup continues to the real invitation, accepting trailing slash",
+      "pass": true
+    },
+    {
+      "name": "new-password requirements validate before server submission",
+      "pass": true
+    },
+    {
+      "name": "real invitation activates QA account with correct success copy",
+      "pass": true
+    },
+    {
+      "name": "used invitation is rejected with recovery instructions",
+      "pass": true
+    },
+    {
+      "name": "real QA login rejects bad credentials generically",
+      "pass": true
+    },
+    {
+      "name": "real QA login honors a safe workspace next path",
+      "pass": true
+    },
+    {
+      "name": "forgot password creates a real QA-only demo reset link",
+      "pass": true
+    },
+    {
+      "name": "real reset changes QA password with correct completion state",
+      "pass": true
+    },
+    {
+      "name": "used reset is rejected and links to recovery",
+      "pass": true
+    },
+    {
+      "name": "unknown-email forgot response remains generic with no invented link",
+      "pass": true
+    },
+    {
+      "name": "phone landscape keeps submit reachable by ordinary scrolling",
+      "pass": true
+    },
+    {
+      "name": "Observed tab order",
+      "order": [
+        "login-email",
+        "login-password",
+        "Show password",
+        "Forgot password?",
+        "Log in",
+        "New to your team? Join with an invitation",
+        "Try a demo account",
+        "mydesignnexus"
+      ],
+      "pass": true
+    },
+    {
+      "name": "keyboard traverses form and footer with visible focus; theme toggles",
+      "pass": true
+    }
+  ]
+}

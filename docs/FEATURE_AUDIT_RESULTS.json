@@ -1,0 +1,274 @@
+{
+  "scope": "Selected API flows, not exhaustive Section16 every-control/role fixture audit",
+  "results": [
+    {
+      "name": "Login owner",
+      "status": "pass",
+      "details": {
+        "role": "owner"
+      }
+    },
+    {
+      "name": "Login desk",
+      "status": "pass",
+      "details": {
+        "role": "order_desk"
+      }
+    },
+    {
+      "name": "Login delivery",
+      "status": "pass",
+      "details": {
+        "role": "delivery_manager"
+      }
+    },
+    {
+      "name": "Login sales",
+      "status": "pass",
+      "details": {
+        "role": "salesman"
+      }
+    },
+    {
+      "name": "Login accounts",
+      "status": "pass",
+      "details": {
+        "role": "accounts"
+      }
+    },
+    {
+      "name": "Login mysuru",
+      "status": "pass",
+      "details": {
+        "role": "owner"
+      }
+    },
+    {
+      "name": "Login admin",
+      "status": "pass",
+      "details": {
+        "role": "platform_admin"
+      }
+    },
+    {
+      "name": "Public three-line sample totals",
+      "status": "pass",
+      "details": {
+        "shopName": "Basaveshwar Nagar Stores 1",
+        "status": "awaiting_confirmation",
+        "totalPaise": 89202,
+        "lines": [
+          {
+            "skuName": "Surya Gold sunflower oil 1 L",
+            "quantity": 2,
+            "unit": "case",
+            "packSize": "1 L",
+            "pricePaise": 21870,
+            "lineTotalPaise": 43740,
+            "confidence": "medium",
+            "status": "ok"
+          },
+          {
+            "skuName": "Kaveri sugar 1 kg",
+            "quantity": 5,
+            "unit": "kg",
+            "packSize": "1 kg",
+            "pricePaise": 3848,
+            "lineTotalPaise": 19240,
+            "confidence": "high",
+            "status": "ok"
+          },
+          {
+            "skuName": "Nandi biscuits 500 g",
+            "quantity": 1,
+            "unit": "case",
+            "packSize": "500 g",
+            "pricePaise": 26222,
+            "lineTotalPaise": 26222,
+            "confidence": "medium",
+            "status": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Salesman retailer beat isolation",
+      "status": "pass",
+      "details": {
+        "count": 41
+      }
+    },
+    {
+      "name": "Accounts cannot mutate orders",
+      "status": "pass",
+      "details": {
+        "error": {
+          "code": "FORBIDDEN",
+          "message": "Use the platform admin endpoint for this account"
+        }
+      }
+    },
+    {
+      "name": "Admin cannot use business tenant fallback",
+      "status": "pass",
+      "details": {
+        "distributors": 2
+      }
+    },
+    {
+      "name": "Second tenant cannot read first tenant order",
+      "status": "pass",
+      "details": {
+        "status": 404
+      }
+    },
+    {
+      "name": "Create retailer and read it back",
+      "status": "pass",
+      "details": {
+        "id": "e5215acf-f83c-48cf-9d50-7850c34e9f4e"
+      }
+    },
+    {
+      "name": "Fixture creates an unconfirmed persisted order",
+      "status": "pass",
+      "details": {
+        "id": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+        "status": "awaiting_confirmation"
+      }
+    },
+    {
+      "name": "Desk cannot confirm without shop reply",
+      "status": "pass",
+      "details": {
+        "error": {
+          "code": "SHOP_CONFIRMATION_REQUIRED",
+          "message": "Only an explicit shop reply from the simulator can confirm this order"
+        }
+      }
+    },
+    {
+      "name": "Request confirmation produces outbound itemised slip",
+      "status": "pass",
+      "details": {
+        "status": "awaiting_confirmation"
+      }
+    },
+    {
+      "name": "Explicit shop confirmation persists event",
+      "status": "pass",
+      "details": {
+        "status": "confirmed",
+        "totalPaise": 85901
+      }
+    },
+    {
+      "name": "Plan unassigned confirmed orders into a run",
+      "status": "pass",
+      "details": {
+        "runId": "3299de09-2863-462a-9c6c-d59daf03ee7a",
+        "stops": 1
+      }
+    },
+    {
+      "name": "Run load/start and per-stop partial-delivery reason",
+      "status": "pass",
+      "details": {
+        "runId": "3299de09-2863-462a-9c6c-d59daf03ee7a",
+        "stopId": "f4c7df50-7aa1-4d1e-b818-2d1f349ae10f",
+        "status": "partly",
+        "reason": "QA demo: one packet returned",
+        "retest": "Read back persisted outcome; initial assertion expected order enum partly_delivered instead of stop enum partly. Load/start and missing-reason checks succeeded in the original run."
+      }
+    },
+    {
+      "name": "Human review approves alias; next order matches and money recomputes",
+      "status": "pass",
+      "details": {
+        "alias": "auditbhjgdheifcahj",
+        "quantity": 2,
+        "totalPaise": 7216
+      }
+    },
+    {
+      "name": "STOP persists and suppresses later outbound",
+      "status": "pass",
+      "details": {
+        "outboundUnchanged": 5
+      }
+    },
+    {
+      "name": "Price edit rejects wrong step-up password",
+      "status": "pass",
+      "details": {
+        "status": 403
+      }
+    },
+    {
+      "name": "Single-use invite and reset persist for QA member",
+      "status": "pass",
+      "details": {
+        "inviteSingleUse": true,
+        "resetSingleUse": true,
+        "sixthFailureLocks": true
+      }
+    },
+    {
+      "name": "Delivery slip is actual PDF",
+      "status": "pass",
+      "details": {
+        "bytes": 2113
+      }
+    },
+    {
+      "name": "Sample run documents are actual PDFs",
+      "status": "pass",
+      "details": {
+        "runId": "3299de09-2863-462a-9c6c-d59daf03ee7a"
+      }
+    },
+    {
+      "name": "Persisted Tally log export",
+      "status": "pass",
+      "details": {
+        "rows": 1,
+        "mode": "simulated"
+      }
+    },
+    {
+      "name": "Simulated Tally failure/retry persists as Accounts",
+      "status": "pass",
+      "details": {
+        "before": {
+          "id": "b6ef7276-0cec-4074-90f7-03e45d8a315d",
+          "distributorId": "demo-sri-manjunatha",
+          "orderId": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+          "voucherType": "Sales Order",
+          "status": "failed",
+          "attempts": 1,
+          "responseSummary": "QA demo: simulated Tally unavailable; no external connection attempted",
+          "createdAt": "2026-12-04T09:00:35.000Z",
+          "updatedAt": "2026-12-04T09:12:33.000Z"
+        },
+        "after": {
+          "id": "b6ef7276-0cec-4074-90f7-03e45d8a315d",
+          "distributorId": "demo-sri-manjunatha",
+          "orderId": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+          "voucherType": "Sales Order",
+          "status": "synced",
+          "attempts": 2,
+          "responseSummary": "Simulated Tally bridge accepted the sales order",
+          "createdAt": "2026-12-04T09:00:35.000Z",
+          "updatedAt": "2026-12-04T09:12:35.000Z"
+        },
+        "liveBridge": false,
+        "scope": "Controlled QA fixture, not a WebSocket bridge or real Tally voucher"
+      }
+    }
+  ],
+  "persistenceProbe": {
+    "orderId": "0c3e4e3a-a17f-4590-bcd7-ab698158bc17",
+    "retailerId": "e5215acf-f83c-48cf-9d50-7850c34e9f4e",
+    "runId": "3299de09-2863-462a-9c6c-d59daf03ee7a"
+  }
+}

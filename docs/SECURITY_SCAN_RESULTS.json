@@ -1,0 +1,16 @@
+{
+  "scope": "Bounded regex/package scan, not a security certification or exhaustive supply-chain/secret audit",
+  "candidateFiles": 260,
+  "credentialPatternCandidateFilenames": [],
+  "forbiddenSourceImportFilenames": [],
+  "forbiddenRuntimeDependencies": [],
+  "environmentFilesInCandidateSet": [],
+  "privateAuthStateInCandidateSet": false,
+  "analyticsConfig": "Managed analytics disabled, verified config revision 4",
+  "openSecurityGaps": [
+    "Origin/CSRF hardening for SameSite=None Preview cookies",
+    "Live webhook signatures/replay and encrypted credential flow",
+    "Full endpoint/role/privacy/export matrix",
+    "Retention jobs and graceful shutdown"
+  ]
+}

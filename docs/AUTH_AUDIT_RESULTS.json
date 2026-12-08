@@ -1,0 +1,3697 @@
+{
+  "scope": "Signed-out default forms: 7 required sizes plus phone landscape and 320px reflow, both themes; geometry and automated axe checks. Not native-device, screen-reader or complete WCAG certification.",
+  "results": [
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 342,
+          "right": 344,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-360-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 344,
+          "right": 344,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-360-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 298,
+          "right": 344,
+          "bottom": 524
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-360-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 266,
+          "right": 344,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-360-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 266,
+          "right": 344,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-360-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 342,
+          "right": 374,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-390-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 344,
+          "right": 374,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-390-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 202,
+          "width": 358,
+          "height": 278,
+          "right": 374,
+          "bottom": 480
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 90,
+          "right": 374,
+          "bottom": 178
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-390-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 266,
+          "right": 374,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-390-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 202,
+          "width": 358,
+          "height": 266,
+          "right": 374,
+          "bottom": 468
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 90,
+          "right": 374,
+          "bottom": 178
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-390-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 342,
+          "right": 608,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-768-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 250,
+          "width": 448,
+          "height": 320,
+          "right": 608,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 608,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-768-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 278,
+          "right": 608,
+          "bottom": 504
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-768-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 250,
+          "width": 448,
+          "height": 266,
+          "right": 608,
+          "bottom": 516
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 608,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-768-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 266,
+          "right": 608,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-768-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 342,
+          "right": 968,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1024-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 266,
+          "width": 425.609375,
+          "height": 320,
+          "right": 968,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 114,
+          "right": 968,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1024-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 278,
+          "right": 968,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1024-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 266,
+          "width": 425.609375,
+          "height": 266,
+          "right": 968,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 114,
+          "right": 968,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1024-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 266,
+          "right": 968,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1024-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1168,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1280-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1168,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1168,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1280-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1168,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1280-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1168,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1168,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1280-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1168,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1280-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1286,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1286,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1286,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1286,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1286,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1286,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1286,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1440-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1640,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1920-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1640,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1640,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1920-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1640,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1920-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1640,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1640,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1920-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1640,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1920-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 342,
+          "right": 646,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-844-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 250,
+          "width": 448,
+          "height": 320,
+          "right": 646,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 646,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-844-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 278,
+          "right": 646,
+          "bottom": 504
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-844-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 250,
+          "width": 448,
+          "height": 266,
+          "right": 646,
+          "bottom": 516
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 646,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-844-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 266,
+          "right": 646,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-844-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "light",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 342,
+          "right": 304,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-320-light.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "light",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 284,
+          "width": 288,
+          "height": 368,
+          "right": 304,
+          "bottom": 652
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 172,
+          "right": 304,
+          "bottom": 260
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-320-light.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "light",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 298,
+          "right": 304,
+          "bottom": 524
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-320-light.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "light",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 266,
+          "right": 304,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-320-light.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "light",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 266,
+          "right": 304,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-320-light.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 342,
+          "right": 344,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-360-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 344,
+          "right": 344,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-360-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 298,
+          "right": 344,
+          "bottom": 524
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-360-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 266,
+          "right": 344,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-360-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "metrics": {
+        "viewport": {
+          "width": 360,
+          "height": 740
+        },
+        "scrollWidth": 360,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 328,
+          "height": 266,
+          "right": 344,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 328,
+          "height": 114,
+          "right": 344,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-360-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 342,
+          "right": 374,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-390-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 344,
+          "right": 374,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-390-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 202,
+          "width": 358,
+          "height": 278,
+          "right": 374,
+          "bottom": 480
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 90,
+          "right": 374,
+          "bottom": 178
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-390-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 358,
+          "height": 266,
+          "right": 374,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 114,
+          "right": 374,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-390-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "scrollWidth": 390,
+        "form": {
+          "x": 16,
+          "y": 202,
+          "width": 358,
+          "height": 266,
+          "right": 374,
+          "bottom": 468
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 358,
+          "height": 90,
+          "right": 374,
+          "bottom": 178
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-390-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 342,
+          "right": 608,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-768-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 250,
+          "width": 448,
+          "height": 320,
+          "right": 608,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 608,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-768-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 278,
+          "right": 608,
+          "bottom": 504
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-768-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 250,
+          "width": 448,
+          "height": 266,
+          "right": 608,
+          "bottom": 516
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 608,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-768-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "scrollWidth": 768,
+        "form": {
+          "x": 160,
+          "y": 226,
+          "width": 448,
+          "height": 266,
+          "right": 608,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 160,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 608,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-768-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 342,
+          "right": 968,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1024-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 266,
+          "width": 425.609375,
+          "height": 320,
+          "right": 968,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 114,
+          "right": 968,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1024-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 278,
+          "right": 968,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1024-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 266,
+          "width": 425.609375,
+          "height": 266,
+          "right": 968,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 114,
+          "right": 968,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1024-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "metrics": {
+        "viewport": {
+          "width": 1024,
+          "height": 768
+        },
+        "scrollWidth": 1024,
+        "form": {
+          "x": 542.390625,
+          "y": 242,
+          "width": 425.609375,
+          "height": 266,
+          "right": 968,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 542.390625,
+          "y": 120,
+          "width": 425.609375,
+          "height": 90,
+          "right": 968,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1024-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1168,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1280-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1168,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1168,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1280-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1168,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1280-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1168,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1168,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1280-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 1280,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 1280,
+          "height": 800
+        },
+        "scrollWidth": 1280,
+        "form": {
+          "x": 720,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1168,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 720,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1168,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1280-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1286,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1286,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1286,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1286,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1286,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1286,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "scrollWidth": 1440,
+        "form": {
+          "x": 838,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1286,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 838,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1286,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1440-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 342,
+          "right": 1640,
+          "bottom": 584
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-1920-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 266,
+          "width": 448,
+          "height": 320,
+          "right": 1640,
+          "bottom": 586
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1640,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-1920-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 278,
+          "right": 1640,
+          "bottom": 520
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-1920-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 266,
+          "width": 448,
+          "height": 266,
+          "right": 1640,
+          "bottom": 532
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 114,
+          "right": 1640,
+          "bottom": 234
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-1920-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 1920,
+      "height": 1080,
+      "metrics": {
+        "viewport": {
+          "width": 1920,
+          "height": 1080
+        },
+        "scrollWidth": 1920,
+        "form": {
+          "x": 1192,
+          "y": 242,
+          "width": 448,
+          "height": 266,
+          "right": 1640,
+          "bottom": 508
+        },
+        "heading": {
+          "x": 1192,
+          "y": 120,
+          "width": 448,
+          "height": 90,
+          "right": 1640,
+          "bottom": 210
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-1920-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 342,
+          "right": 646,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-844-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 250,
+          "width": 448,
+          "height": 320,
+          "right": 646,
+          "bottom": 570
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 646,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-844-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 278,
+          "right": 646,
+          "bottom": 504
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-844-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 250,
+          "width": 448,
+          "height": 266,
+          "right": 646,
+          "bottom": 516
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 114,
+          "right": 646,
+          "bottom": 218
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-844-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 844,
+      "height": 390,
+      "metrics": {
+        "viewport": {
+          "width": 844,
+          "height": 390
+        },
+        "scrollWidth": 844,
+        "form": {
+          "x": 198,
+          "y": 226,
+          "width": 448,
+          "height": 266,
+          "right": 646,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 198,
+          "y": 104,
+          "width": 448,
+          "height": 90,
+          "right": 646,
+          "bottom": 194
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-844-dark.png",
+      "pass": true
+    },
+    {
+      "route": "login",
+      "theme": "dark",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 342,
+          "right": 304,
+          "bottom": 568
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/login-320-dark.png",
+      "pass": true
+    },
+    {
+      "route": "signup",
+      "theme": "dark",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 284,
+          "width": 288,
+          "height": 368,
+          "right": 304,
+          "bottom": 652
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 172,
+          "right": 304,
+          "bottom": 260
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/signup-320-dark.png",
+      "pass": true
+    },
+    {
+      "route": "forgot-password",
+      "theme": "dark",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 298,
+          "right": 304,
+          "bottom": 524
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/forgot-password-320-dark.png",
+      "pass": true
+    },
+    {
+      "route": "invite",
+      "theme": "dark",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 266,
+          "right": 304,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/invite-320-dark.png",
+      "pass": true
+    },
+    {
+      "route": "reset-password",
+      "theme": "dark",
+      "width": 320,
+      "height": 800,
+      "metrics": {
+        "viewport": {
+          "width": 320,
+          "height": 800
+        },
+        "scrollWidth": 320,
+        "form": {
+          "x": 16,
+          "y": 226,
+          "width": 288,
+          "height": 266,
+          "right": 304,
+          "bottom": 492
+        },
+        "heading": {
+          "x": 16,
+          "y": 88,
+          "width": 288,
+          "height": 114,
+          "right": 304,
+          "bottom": 202
+        },
+        "alignment": [],
+        "overlap": [],
+        "undersized": [],
+        "escape": [],
+        "revealCentered": true,
+        "headings": 1,
+        "credit": true,
+        "contact": true
+      },
+      "axe": [],
+      "errors": [],
+      "screenshot": "docs/screenshots/auth-after/reset-password-320-dark.png",
+      "pass": true
+    }
+  ],
+  "complete": true,
+  "expectedCount": 90
+}

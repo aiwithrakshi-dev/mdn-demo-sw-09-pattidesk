@@ -1,0 +1,25 @@
+{
+  "status": "blocked_draft",
+  "wordErrorRate": 0.08267716535433071,
+  "maxChapterOffsetMs": 420,
+  "integratedLufs": -16.9,
+  "truePeakDbtp": -1.9,
+  "fullWatchAndListenPass": true,
+  "allFeatureRowsCovered": false,
+  "allFrameBadgeSamplesPass": false,
+  "outroOcrPass": false,
+  "readableAt720p": false,
+  "auditsAccepted": false,
+  "evidence": {
+    "wordErrorRateAndChapterOffsets": "SYNC_MEASUREMENTS.json; FINAL_MIX_TRANSCRIPTION.json",
+    "loudness": "LOUDNESS_REPORT.txt (FFmpeg ebur128 true-peak mode)",
+    "fullWatchAndListen": "../docs/VIDEO_REVIEW.md native whole-film qualitative review",
+    "readableAt720p": "Main copy qualitatively readable; small app table text softer. Strict all-text readability not accepted."
+  },
+  "unmeasured": [
+    "maxBulletOffsetMs",
+    "maxHighlightOffsetMs",
+    "Automated every-second badge/OCR samples"
+  ],
+  "notes": "Only observed measurements/qualitative review are recorded. False flags are open gates, not fabricated failing measurements. No publication approval."
+}

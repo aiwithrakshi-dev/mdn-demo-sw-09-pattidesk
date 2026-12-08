@@ -1,0 +1,80 @@
+{
+  "measured": true,
+  "sampleRateHz": 48000,
+  "gapSeconds": 0.5,
+  "totalDurationSeconds": 125.52,
+  "scenes": [
+    {
+      "id": "01",
+      "startSeconds": 0.0,
+      "durationSeconds": 14.24,
+      "endSeconds": 14.24,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "02",
+      "startSeconds": 14.74,
+      "durationSeconds": 14.72,
+      "endSeconds": 29.46,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "03",
+      "startSeconds": 29.96,
+      "durationSeconds": 12.08,
+      "endSeconds": 42.04,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "04",
+      "startSeconds": 42.54,
+      "durationSeconds": 13.28,
+      "endSeconds": 55.82,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "05",
+      "startSeconds": 56.32,
+      "durationSeconds": 13.08,
+      "endSeconds": 69.4,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "06",
+      "startSeconds": 69.9,
+      "durationSeconds": 13.68,
+      "endSeconds": 83.58,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "07",
+      "startSeconds": 84.08,
+      "durationSeconds": 12.68,
+      "endSeconds": 96.76,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "08",
+      "startSeconds": 97.26,
+      "durationSeconds": 13.24,
+      "endSeconds": 110.5,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    },
+    {
+      "id": "09",
+      "startSeconds": 111.0,
+      "durationSeconds": 14.52,
+      "endSeconds": 125.52,
+      "gapAfterSeconds": 0.5,
+      "beats": []
+    }
+  ]
+}

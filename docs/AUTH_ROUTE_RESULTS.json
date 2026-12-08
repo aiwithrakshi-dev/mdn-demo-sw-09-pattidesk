@@ -1,0 +1,40 @@
+{
+  "scope": "Supplementary route variants and affected public-page smoke checks; no account mutations.",
+  "checks": [
+    {
+      "route": "signup",
+      "selector": "#invitation-link",
+      "pass": true
+    },
+    {
+      "route": "SIGNUP",
+      "selector": "#invitation-link",
+      "pass": true
+    },
+    {
+      "route": "INVITE",
+      "selector": "#new-password",
+      "pass": true
+    },
+    {
+      "route": "RESET-PASSWORD",
+      "selector": "#new-password",
+      "pass": true
+    },
+    {
+      "route": "/guides",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "route": "/privacy",
+      "errors": [],
+      "pass": true
+    },
+    {
+      "route": "/try",
+      "errors": [],
+      "pass": true
+    }
+  ]
+}

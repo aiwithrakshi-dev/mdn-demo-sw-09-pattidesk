@@ -1,0 +1,122 @@
+/*! Patti · Design & developed by mydesignnexus — https://www.mydesignnexus.in/ */
+:root {
+  --bg: #f8f6f1;
+  --surface: #ffffff;
+  --surface-2: #eeebe3;
+  --line: #dcd7cc;
+  --ink: #151815;
+  --ink-2: #5c615c;
+  --primary: #17663a;
+  --on-primary: #ffffff;
+  --confirmed: #2f5e9e;
+  --waiting: #a16207;
+  --review: #c2410c;
+  --danger: #b42318;
+  --wa: #e7f6ec;
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-14: 56px;
+  --s-20: 80px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --font-body: "Anek Latin", "Anek Kannada", "Anek Devanagari", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --display: clamp(40px, 5vw, 64px);
+  --h1: 28px;
+  --h2: 20px;
+  --h3: 16px;
+  --body: 16px;
+  --transcript: 17px;
+  --body-sm: 13px;
+  --label: 12px;
+  --figure-xl: 40px;
+  --shadow-1:
+    0 0 0 1px rgba(0, 0, 0, 0.06), 0 1px 1px -0.5px rgba(0, 0, 0, 0.06),
+    0 3px 3px -1.5px rgba(0, 0, 0, 0.06), 0 6px 6px -3px rgba(0, 0, 0, 0.06),
+    0 12px 12px -6px rgba(0, 0, 0, 0.06);
+  --shadow-2:
+    0 2.8px 2.2px rgba(0, 0, 0, 0.034), 0 6.7px 5.3px rgba(0, 0, 0, 0.048),
+    0 12.5px 10px rgba(0, 0, 0, 0.06), 0 22.3px 17.9px rgba(0, 0, 0, 0.072),
+    0 41.8px 33.4px rgba(0, 0, 0, 0.086);
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary-foreground: var(--on-primary);
+  --secondary: var(--surface-2);
+  --secondary-foreground: var(--ink);
+  --muted: var(--surface-2);
+  --muted-foreground: var(--ink-2);
+  --accent: var(--wa);
+  --accent-foreground: var(--primary);
+  --destructive: var(--danger);
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--primary);
+  --radius: 10px;
+}
+.dark {
+  --bg: #101311;
+  --surface: #181c19;
+  --surface-2: #202521;
+  --line: #2d332e;
+  --ink: #ecede8;
+  --ink-2: #a5aaa3;
+  --primary: #5bd08b;
+  --on-primary: #04210f;
+  --confirmed: #86aeea;
+  --waiting: #facc15;
+  --review: #fb923c;
+  --danger: #f47067;
+  --wa: #16301f;
+}
+
+/* Workspace-scoped semantic values share this token authority. */
+.workspace-root,
+.login-page {
+  --bg: #f8f6f1;
+  --surface: #fff;
+  --surface-2: #eeebe3;
+  --line: #dcd7cc;
+  --ink: #151815;
+  --ink-2: #5c615c;
+  --primary: #17663a;
+  --on-primary: #fff;
+  --confirmed: #2f5e9e;
+  --waiting: #a16207;
+  --review: #c2410c;
+  --danger: #b42318;
+  --wa: #e7f6ec;
+  --shadow-1: 0 4px 16px rgba(21, 24, 21, 0.08);
+  --shadow-2: 0 14px 34px rgba(21, 24, 21, 0.14);
+}
+.dark .login-page,
+.workspace-root[data-theme="dark"],
+.login-page[data-theme="dark"] {
+  --bg: #101311;
+  --surface: #181c19;
+  --surface-2: #202521;
+  --line: #2d332e;
+  --ink: #ecede8;
+  --ink-2: #a5aaa3;
+  --primary: #5bd08b;
+  --on-primary: #04210f;
+  --confirmed: #86aeea;
+  --waiting: #facc15;
+  --review: #fb923c;
+  --danger: #f47067;
+  --wa: #16301f;
+  --shadow-1: 0 4px 16px rgba(0, 0, 0, 0.2);
+  --shadow-2: 0 14px 34px rgba(0, 0, 0, 0.3);
+}
+
+:root { --device-frame: #27302a; }

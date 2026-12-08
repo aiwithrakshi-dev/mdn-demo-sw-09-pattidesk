@@ -1,0 +1,197 @@
+{
+  "scope": "Five deterministic text cases only; NOT forty audio fixtures, STT benchmark, script-native-language precision or recall",
+  "results": [
+    {
+      "language": "Kannada (romanised, mixed)",
+      "text": "eradu case Surya Gold ondu litre, aidu kg sakkare, ondu case Nandi biscuit",
+      "ids": [
+        "sku-0001",
+        "sku-0003",
+        "sku-0002"
+      ],
+      "quantities": [
+        2,
+        5,
+        1
+      ],
+      "status": "pass",
+      "http": 200,
+      "lines": [
+        {
+          "skuName": "Surya Gold sunflower oil 1 L",
+          "quantity": 2,
+          "unit": "case",
+          "packSize": "1 L",
+          "pricePaise": 21870,
+          "lineTotalPaise": 43740,
+          "confidence": "medium",
+          "status": "ok"
+        },
+        {
+          "skuName": "Kaveri sugar 1 kg",
+          "quantity": 5,
+          "unit": "kg",
+          "packSize": "1 kg",
+          "pricePaise": 3848,
+          "lineTotalPaise": 19240,
+          "confidence": "high",
+          "status": "ok"
+        },
+        {
+          "skuName": "Nandi biscuits 500 g",
+          "quantity": 1,
+          "unit": "case",
+          "packSize": "500 g",
+          "pricePaise": 26222,
+          "lineTotalPaise": 26222,
+          "confidence": "medium",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "language": "Hindi (romanised, mixed)",
+      "text": "do case Surya Gold ek litre, paanch kg cheeni, ek case Nandi biscuit",
+      "ids": [
+        "sku-0001",
+        "sku-0003",
+        "sku-0002"
+      ],
+      "quantities": [
+        2,
+        5,
+        1
+      ],
+      "status": "pass",
+      "http": 200,
+      "lines": [
+        {
+          "skuName": "Surya Gold sunflower oil 1 L",
+          "quantity": 2,
+          "unit": "case",
+          "packSize": "1 L",
+          "pricePaise": 21870,
+          "lineTotalPaise": 43740,
+          "confidence": "medium",
+          "status": "ok"
+        },
+        {
+          "skuName": "Kaveri sugar 1 kg",
+          "quantity": 5,
+          "unit": "kg",
+          "packSize": "1 kg",
+          "pricePaise": 3848,
+          "lineTotalPaise": 19240,
+          "confidence": "medium",
+          "status": "ok"
+        },
+        {
+          "skuName": "Nandi biscuits 500 g",
+          "quantity": 1,
+          "unit": "case",
+          "packSize": "500 g",
+          "pricePaise": 26222,
+          "lineTotalPaise": 26222,
+          "confidence": "medium",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "language": "English",
+      "text": "2 case Surya Gold 1 litre, 5 kg sugar, 1 case Nandi biscuit",
+      "ids": [
+        "sku-0001",
+        "sku-0003",
+        "sku-0002"
+      ],
+      "quantities": [
+        2,
+        5,
+        1
+      ],
+      "status": "pass",
+      "http": 200,
+      "lines": [
+        {
+          "skuName": "Surya Gold sunflower oil 1 L",
+          "quantity": 2,
+          "unit": "case",
+          "packSize": "1 L",
+          "pricePaise": 21870,
+          "lineTotalPaise": 43740,
+          "confidence": "medium",
+          "status": "ok"
+        },
+        {
+          "skuName": "Kaveri sugar 1 kg",
+          "quantity": 5,
+          "unit": "kg",
+          "packSize": "1 kg",
+          "pricePaise": 3848,
+          "lineTotalPaise": 19240,
+          "confidence": "medium",
+          "status": "ok"
+        },
+        {
+          "skuName": "Nandi biscuits 500 g",
+          "quantity": 1,
+          "unit": "case",
+          "packSize": "500 g",
+          "pricePaise": 26222,
+          "lineTotalPaise": 26222,
+          "confidence": "medium",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "language": "Missing quantity safety",
+      "text": "Surya Gold 1 litre",
+      "ids": [
+        "sku-0001"
+      ],
+      "quantities": [
+        null
+      ],
+      "status": "pass",
+      "http": 200,
+      "lines": [
+        {
+          "skuName": "Surya Gold sunflower oil 1 L",
+          "quantity": null,
+          "unit": null,
+          "packSize": "1 L",
+          "pricePaise": 3645,
+          "lineTotalPaise": 0,
+          "confidence": "medium",
+          "status": "ask_shop"
+        }
+      ]
+    },
+    {
+      "language": "Fraction safety",
+      "text": "1.5 kg sugar",
+      "ids": [
+        "sku-0003"
+      ],
+      "quantities": [
+        null
+      ],
+      "status": "pass",
+      "http": 200,
+      "lines": [
+        {
+          "skuName": "Kaveri sugar 1 kg",
+          "quantity": null,
+          "unit": "kg",
+          "packSize": "1 kg",
+          "pricePaise": 3848,
+          "lineTotalPaise": 0,
+          "confidence": "medium",
+          "status": "ask_shop"
+        }
+      ]
+    }
+  ]
+}

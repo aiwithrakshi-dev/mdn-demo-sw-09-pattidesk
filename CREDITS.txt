@@ -1,0 +1,10 @@
+Patti
+Design & developed by mydesignnexus — https://www.mydesignnexus.in/
+WhatsApp Contact: +91 8861 241984
+
+This deliverable is a functional demo, not an accepted production system.
+Demo products, shops and people are fictional. WhatsApp and Tally activity is
+simulated unless explicitly described otherwise. Read docs/OUTSTANDING.md
+and docs/ACCEPTANCE.md before any live use.
+
+Third-party open-source dependencies retain their respective licences.

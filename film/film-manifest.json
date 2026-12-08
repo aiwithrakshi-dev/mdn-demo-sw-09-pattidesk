@@ -1,0 +1,42 @@
+{
+  "generatedAt": "2026-12-04T09:27:44.812Z",
+  "durationSeconds": 125.52,
+  "fps": 30,
+  "files": [
+    "patti-product-film-1080p.mp4",
+    "patti-product-film-720p.mp4",
+    "patti-product-film-1080p.webm",
+    "poster.webp",
+    "captions.en.vtt",
+    "chapters.vtt",
+    "transcript.md"
+  ],
+  "clips": [
+    "clips/02-shops-just-send-a-voice-note.mp4",
+    "clips/03-from-voice-to-items-in-seconds.mp4",
+    "clips/04-every-order-confirmed-in-their-language.mp4",
+    "clips/05-unsure-items-come-to-you.mp4",
+    "clips/06-your-products-your-prices.mp4",
+    "clips/07-batch-orders-into-routes.mp4",
+    "clips/08-orders-flow-into-tally.mp4"
+  ],
+  "voice": {
+    "provider": "Manus",
+    "voiceId": "en-in-storyteller-1",
+    "language": "en-IN",
+    "accent": "Indian English",
+    "sampleRateHz": 48000,
+    "delivery": "warm, clear, confident, restrained pace; pronounce Patti as put-tee, Hubballi as hoo-buh-lee, kirana as kee-rah-nah, and Tally as tal-lee",
+    "audioFiles": "audio/{sceneId}.wav"
+  },
+  "draft": true,
+  "musicBed": "audio/patti-original-bed.mp3",
+  "captureEvidence": "capture-log.json",
+  "mediaEvidence": [
+    "MEDIA_PROBE.json",
+    "LOUDNESS_REPORT.txt",
+    "QA.md",
+    "SYNC_REPORT.md"
+  ],
+  "notes": "Real Playwright app captures; final STT/WER/action-offset/OCR publication gates remain pending."
+}

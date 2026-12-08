@@ -1,0 +1,277 @@
+{
+  "complete": true,
+  "expectedCount": 20,
+  "rateLimitObservations": [
+    {
+      "state": "reset-error",
+      "width": 1440,
+      "theme": "dark",
+      "status": 429,
+      "screenshot": "docs/screenshots/auth-after/state-rate-limit-1440-dark.png",
+      "violations": []
+    }
+  ],
+  "scope": "5 non-default states at phone/desktop in both themes. Only pending requests are deliberately delayed then aborted; other responses use the real server. Generic success uses a nonexistent email, not a fabricated reset success.",
+  "results": [
+    {
+      "state": "login-validation",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-validation-390-light.png",
+      "pass": true
+    },
+    {
+      "state": "invite-error",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-invite-error-390-light.png",
+      "pass": true
+    },
+    {
+      "state": "reset-error",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-reset-error-390-light.png",
+      "pass": true
+    },
+    {
+      "state": "forgot-success",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-forgot-success-390-light.png",
+      "pass": true
+    },
+    {
+      "state": "login-loading",
+      "width": 390,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-loading-390-light.png",
+      "pass": true
+    },
+    {
+      "state": "login-validation",
+      "width": 1440,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-validation-1440-light.png",
+      "pass": true
+    },
+    {
+      "state": "invite-error",
+      "width": 1440,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-invite-error-1440-light.png",
+      "pass": true
+    },
+    {
+      "state": "reset-error",
+      "width": 1440,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-reset-error-1440-light.png",
+      "pass": true
+    },
+    {
+      "state": "forgot-success",
+      "width": 1440,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-forgot-success-1440-light.png",
+      "pass": true
+    },
+    {
+      "state": "login-loading",
+      "width": 1440,
+      "theme": "light",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-loading-1440-light.png",
+      "pass": true
+    },
+    {
+      "state": "login-validation",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-validation-390-dark.png",
+      "pass": true
+    },
+    {
+      "state": "invite-error",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-invite-error-390-dark.png",
+      "pass": true
+    },
+    {
+      "state": "reset-error",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-reset-error-390-dark.png",
+      "pass": true
+    },
+    {
+      "state": "forgot-success",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-forgot-success-390-dark.png",
+      "pass": true
+    },
+    {
+      "state": "login-loading",
+      "width": 390,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-loading-390-dark.png",
+      "pass": true
+    },
+    {
+      "state": "login-validation",
+      "width": 1440,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-validation-1440-dark.png",
+      "pass": true
+    },
+    {
+      "state": "invite-error",
+      "width": 1440,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-invite-error-1440-dark.png",
+      "pass": true
+    },
+    {
+      "state": "reset-error",
+      "width": 1440,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-reset-error-1440-dark.png",
+      "pass": true
+    },
+    {
+      "state": "forgot-success",
+      "width": 1440,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-forgot-success-1440-dark.png",
+      "pass": true
+    },
+    {
+      "state": "login-loading",
+      "width": 1440,
+      "theme": "dark",
+      "geometry": {
+        "overflow": false,
+        "misaligned": 0,
+        "escaped": 0
+      },
+      "axe": [],
+      "screenshot": "docs/screenshots/auth-after/state-login-loading-1440-dark.png",
+      "pass": true
+    }
+  ]
+}
